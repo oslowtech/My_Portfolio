@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="URSA - Unified Rocket Simulation Application">
+    <meta name="keywords" content="rocket, simulation, PySide6, RocketPy, aerospace">
+    <title>URSA - Rocket Simulation | Portfolio</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/projects.css">
+</head>
+<body>
+    <!-- Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-text">Portfolio</span>
+                <span class="logo-dot"></span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="../index.html#hero" class="nav-link" data-text="Home">Home</a>
+                <a href="../index.html#skills" class="nav-link" data-text="Skills">Skills</a>
+                <a href="../index.html#experience" class="nav-link" data-text="Experience">Experience</a>
+                <a href="../projects.html" class="nav-link active" data-text="Projects">Projects</a>
+                <a href="../about.html" class="nav-link" data-text="About">About</a>
+            </div>
+
+            <a href="../index.html#contact" class="nav-cta">
+                <span>Let's Talk</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav">
+        <div class="mobile-nav-content">
+            <div class="mobile-nav-links">
+                <a href="../index.html#hero" class="mobile-nav-link">
+                    <span class="mobile-link-number">01</span>
+                    <span class="mobile-link-text">Home</span>
+                </a>
+                <a href="../index.html#skills" class="mobile-nav-link">
+                    <span class="mobile-link-number">02</span>
+                    <span class="mobile-link-text">Skills</span>
+                </a>
+                <a href="../index.html#experience" class="mobile-nav-link">
+                    <span class="mobile-link-number">03</span>
+                    <span class="mobile-link-text">Experience</span>
+                </a>
+                <a href="../projects.html" class="mobile-nav-link">
+                    <span class="mobile-link-number">04</span>
+                    <span class="mobile-link-text">Projects</span>
+                </a>
+                <a href="../about.html" class="mobile-nav-link">
+                    <span class="mobile-link-number">05</span>
+                    <span class="mobile-link-text">About</span>
+                </a>
+            </div>
+            <div class="mobile-nav-footer">
+                <a href="mailto:pranjalgiri1122005@gmail.com" class="mobile-email">pranjalgiri1122005@gmail.com</a>
+                <div class="mobile-socials">
+                    <a href="https://github.com/oslowtech" aria-label="GitHub">GH</a>
+                    <a href="https://www.linkedin.com/in/pranjal-giri-057758260/" aria-label="LinkedIn">LI</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="project-detail-page">
+        <!-- Hero Section -->
+        <section class="project-detail-hero">
+            <div class="project-detail-bg">
+                <div class="projects-grid-lines"></div>
+            </div>
+            
+            <div class="container">
+                <div class="project-detail-content">
+                    <a href="../projects.html" class="back-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 12H5M12 19l-7-7 7-7"/>
+                        </svg>
+                        <span>Back to Projects</span>
+                    </a>
+                    
+                    <div class="project-detail-header">
+                        <span class="project-category-tag">Simulation</span>
+                        <h1 class="project-detail-title">URSA - Unified Rocket Simulation Application</h1>
+                        <p class="projects-subtitle">A comprehensive virtual 3D rocket simulation platform with immersive physics calculations and interactive trajectory visualization.</p>
+                        
+                        <div class="project-detail-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Role</span>
+                                <span class="meta-value">Software Developer</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Year</span>
+                                <span class="meta-value">2024</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Timeline</span>
+                                <span class="meta-value">4 Months</span>
+                            </div>
+                        </div>
+                        
+                        <div class="project-detail-actions">
+                            <a href="https://github.com/oslowtech" class="btn btn-primary" target="_blank" rel="noopener">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                                <span>View on GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Gallery -->
+        <section class="project-gallery">
+            <div class="container">
+                <div class="gallery-main">
+                    <div class="gallery-placeholder">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                        <span>Project Screenshot / Demo</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-thumbnails">
+                    <div class="gallery-thumb active">
+                        <div class="thumb-placeholder">Image 1</div>
+                    </div>
+                    <div class="gallery-thumb">
+                        <div class="thumb-placeholder">Image 2</div>
+                    </div>
+                    <div class="gallery-thumb">
+                        <div class="thumb-placeholder">Image 3</div>
+                    </div>
+                    <div class="gallery-thumb">
+                        <div class="thumb-placeholder">Image 4</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Info -->
+        <section class="project-info">
+            <div class="container">
+                <div class="project-info-grid">
+                    <div class="project-description">
+                        <h2>About the Project</h2>
+                        <p>
+                            URSA (Unified Rocket Simulation Application) is a sophisticated desktop application that provides 
+                            comprehensive rocket trajectory simulation and visualization capabilities. Designed for aerospace 
+                            enthusiasts, students, and professionals, URSA bridges the gap between complex physics calculations 
+                            and intuitive user experience.
+                        </p>
+                        <p>
+                            Built with PySide6 for the graphical interface and powered by RocketPy for physics simulations, 
+                            URSA enables users to design virtual rockets, configure flight parameters, and visualize flight 
+                            trajectories in real-time. The application handles complex aerodynamic calculations, atmospheric 
+                            modeling, and environmental factors to provide accurate simulation results.
+                        </p>
+                        <p>
+                            The platform features a modern, intuitive interface that makes rocket science accessible. Users can 
+                            modify rocket components, adjust launch parameters, and instantly see the effects on flight paths. 
+                            URSA also includes detailed analytics, including apogee prediction, velocity profiles, and stability 
+                            analysis, making it an invaluable tool for educational and experimental purposes.
+                        </p>
+
+                        <div class="project-features">
+                            <h3>Key Features</h3>
+                            <ul class="features-list">
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                    <span>Interactive 3D visualization of rocket trajectories</span>
+                                </li>
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                    <span>Comprehensive physics engine with RocketPy integration</span>
+                                </li>
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                    <span>Customizable rocket components and configurations</span>
+                                </li>
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                    <span>Real-time atmospheric and environmental modeling</span>
+                                </li>
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                    <span>Detailed flight analytics and performance metrics</span>
+                                </li>
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                    <span>Export capabilities for simulation data and reports</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="project-sidebar">
+                        <div class="sidebar-card">
+                            <h3>Technologies</h3>
+                            <div class="tech-stack-list">
+                                <span>Python</span>
+                                <span>PySide6</span>
+                                <span>RocketPy</span>
+                                <span>Qt</span>
+                                <span>NumPy</span>
+                                <span>Matplotlib</span>
+                                <span>PyQtGraph</span>
+                            </div>
+                        </div>
+
+                        <div class="sidebar-card">
+                            <h3>Project Links</h3>
+                            <div class="links-list">
+                                <a href="https://github.com/oslowtech" target="_blank" rel="noopener">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                    </svg>
+                                    <span>GitHub Repository</span>
+                                </a>
+                                <a href="https://github.com/oslowtech" target="_blank" rel="noopener">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="7 10 12 15 17 10"/>
+                                        <line x1="12" y1="15" x2="12" y2="3"/>
+                                    </svg>
+                                    <span>Download Application</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="sidebar-card">
+                            <h3>Categories</h3>
+                            <div class="tech-stack-list">
+                                <span>Simulation</span>
+                                <span>Desktop App</span>
+                                <span>Aerospace</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Projects -->
+        <section class="related-projects">
+            <div class="container">
+                <h2>Related Projects</h2>
+                <div class="related-grid">
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <span>01</span>
+                            </div>
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Hardware</span>
+                            <h3 class="project-title">Fin-Actuator Control</h3>
+                            <p class="project-description">
+                                Embedded systems for active roll control in rockets.
+                            </p>
+                            <div class="project-links">
+                                <a href="fin-actuator.html" class="project-link">View Project</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <span>02</span>
+                            </div>
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">AI/ML</span>
+                            <h3 class="project-title">Deepfake Detection</h3>
+                            <p class="project-description">
+                                Advanced deep learning for detecting AI-generated media.
+                            </p>
+                            <div class="project-links">
+                                <a href="deepfake-detection.html" class="project-link">View Project</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <span>03</span>
+                            </div>
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">AI/ML</span>
+                            <h3 class="project-title">Mis-Information Detector</h3>
+                            <p class="project-description">
+                                Real-time misinformation detection using NLP.
+                            </p>
+                            <div class="project-links">
+                                <a href="misinformation-detector.html" class="project-link">View Project</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="../index.html" class="footer-logo">
+                        <span class="logo-text">Portfolio</span>
+                        <span class="logo-dot"></span>
+                    </a>
+                    <p class="footer-tagline">Creating digital experiences that inspire.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navigation</h4>
+                        <a href="../index.html">Home</a>
+                        <a href="../projects.html">Projects</a>
+                        <a href="../about.html">About</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <a href="https://github.com/oslowtech" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://www.linkedin.com/in/pranjal-giri-057758260/" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="mailto:pranjalgiri1122005@gmail.com">Email</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+    <script src="../js/projects.js"></script>
+</body>
+</html>

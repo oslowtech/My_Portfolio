@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fin-Actuator for Active Roll Control - Embedded Systems Project">
+    <meta name="keywords" content="embedded systems, rocket, actuator, C++, Arduino, aerospace">
+    <title>Fin-Actuator for Active Roll Control | Portfolio</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/projects.css">
+</head>
+<body>
+    <!-- Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-text">Portfolio</span>
+                <span class="logo-dot"></span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="../index.html#hero" class="nav-link" data-text="Home">Home</a>
+                <a href="../index.html#skills" class="nav-link" data-text="Skills">Skills</a>
+                <a href="../index.html#experience" class="nav-link" data-text="Experience">Experience</a>
+                <a href="../projects.html" class="nav-link active" data-text="Projects">Projects</a>
+                <a href="../about.html" class="nav-link" data-text="About">About</a>
+            </div>
+
+            <a href="../index.html#contact" class="nav-cta">
+                <span>Let's Talk</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav">
+        <div class="mobile-nav-content">
+            <div class="mobile-nav-links">
+                <a href="../index.html#hero" class="mobile-nav-link">
+                    <span class="mobile-link-number">01</span>
+                    <span class="mobile-link-text">Home</span>
+                </a>
+                <a href="../index.html#skills" class="mobile-nav-link">
+                    <span class="mobile-link-number">02</span>
+                    <span class="mobile-link-text">Skills</span>
+                </a>
+                <a href="../index.html#experience" class="mobile-nav-link">
+                    <span class="mobile-link-number">03</span>
+                    <span class="mobile-link-text">Experience</span>
+                </a>
+                <a href="../projects.html" class="mobile-nav-link">
+                    <span class="mobile-link-number">04</span>
+                    <span class="mobile-link-text">Projects</span>
+                </a>
+                <a href="../about.html" class="mobile-nav-link">
+                    <span class="mobile-link-number">05</span>
+                    <span class="mobile-link-text">About</span>
+                </a>
+            </div>
+            <div class="mobile-nav-footer">
+                <a href="mailto:pranjalgiri1122005@gmail.com" class="mobile-email">pranjalgiri1122005@gmail.com</a>
+                <div class="mobile-socials">
+                    <a href="https://github.com/oslowtech" aria-label="GitHub">GH</a>
+                    <a href="https://www.linkedin.com/in/pranjal-giri-057758260/" aria-label="LinkedIn">LI</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="project-detail-page">
+        <!-- Hero Section -->
+        <section class="project-detail-hero">
+            <div class="project-detail-bg">
+                <div class="projects-grid-lines"></div>
+            </div>
+            
+            <div class="container">
+                <div class="project-detail-content">
+                    <a href="../projects.html" class="back-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 12H5M12 19l-7-7 7-7"/>
+                        </svg>
+                        <span>Back to Projects</span>
+                    </a>
+                    
+                    <div class="project-detail-header">
+                        <span class="project-category-tag">Hardware</span>
+                        <h1 class="project-detail-title">Fin-Actuator for Active Roll Control</h1>
+                        <p class="projects-subtitle">Advanced embedded systems project for rocket fin actuator enabling precise active roll control during flight.</p>
+                        
+                        <div class="project-detail-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Role</span>
+                                <span class="meta-value">Embedded Systems Engineer</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Year</span>
+                                <span class="meta-value">2024</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Timeline</span>
+                                <span class="meta-value">5 Months</span>
+                            </div>
+                        </div>
+                        
+                        <div class="project-detail-actions">
+                            <a href="https://github.com/oslowtech" class="btn btn-primary" target="_blank" rel="noopener">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                                <span>View on GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Gallery -->
+        <section class="project-gallery">
+            <div class="container">
+                <div class="gallery-main">
+                    <div class="gallery-placeholder">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                        </svg>
+                        <span>Project Screenshot / Demo</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-thumbnails">
+                    <div class="gallery-thumb active">
+                        <div class="thumb-placeholder">Image 1</div>
+                    </div>
+                    <div class="gallery-thumb">
+                        <div class="thumb-placeholder">Image 2</div>
+                    </div>
+                    <div class="gallery-thumb">
+                        <div class="thumb-placeholder">Image 3</div>
+                    </div>
+                    <div class="gallery-thumb">
+                        <div class="thumb-placeholder">Image 4</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Info -->
+        <section class="project-info">
+            <div class="container">
+                <div class="project-info-grid">
+                    <div class="project-description">
+                        <h2>About the Project</h2>
+                        <p>
+                            The Fin-Actuator for Active Roll Control is a sophisticated embedded systems project designed 
+                            to provide precise control over rocket fin positioning during flight. This system enables active 
+                            stabilization and roll control, significantly improving flight accuracy and performance for model 
+                            and experimental rockets.
+                        </p>
+                        <p>
+                            Developed using C/C++ on Arduino-based microcontrollers, the system integrates multiple sensors 
+                            including gyroscopes, accelerometers, and magnetometers to continuously monitor the rocket's 
+                            orientation. Real-time data processing algorithms calculate the necessary fin adjustments to 
+                            maintain optimal stability and execute commanded maneuvers.
+                        </p>
+                        <p>
+                            The actuator system features custom-designed servo control mechanisms that can respond to 
+                            orientation changes in milliseconds. The firmware implements PID control loops for smooth and 
+                            precise fin movements, while also incorporating safety mechanisms to prevent overcorrection and 
+                            ensure reliable operation under various flight conditions including high G-forces and vibrations.
+                        </p>
+
+                        <div class="project-features">
+                            <h3>Key Features</h3>
+                            <ul class="features-list">
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                    <span>Real-time orientation tracking using IMU sensors</span>
+                                </li>
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                    <span>PID control algorithm for precise fin positioning</span>
+                                </li>
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                    <span>High-speed servo control with millisecond response times</span>
+                                </li>
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                    <span>Telemetry system for real-time flight data transmission</span>
+                                </li>
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                    <span>Fail-safe mechanisms and emergency protocols</span>
+                                </li>
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                    <span>Data logging for post-flight analysis and optimization</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="project-sidebar">
+                        <div class="sidebar-card">
+                            <h3>Technologies</h3>
+                            <div class="tech-stack-list">
+                                <span>C/C++</span>
+                                <span>Arduino</span>
+                                <span>Embedded Systems</span>
+                                <span>IMU Sensors</span>
+                                <span>PID Control</span>
+                                <span>Servo Motors</span>
+                                <span>Telemetry</span>
+                            </div>
+                        </div>
+
+                        <div class="sidebar-card">
+                            <h3>Project Links</h3>
+                            <div class="links-list">
+                                <a href="https://github.com/oslowtech" target="_blank" rel="noopener">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                    </svg>
+                                    <span>GitHub Repository</span>
+                                </a>
+                                <a href="https://github.com/oslowtech" target="_blank" rel="noopener">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                        <polyline points="14 2 14 8 20 8"/>
+                                        <line x1="16" y1="13" x2="8" y2="13"/>
+                                        <line x1="16" y1="17" x2="8" y2="17"/>
+                                        <polyline points="10 9 9 9 8 9"/>
+                                    </svg>
+                                    <span>Documentation</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="sidebar-card">
+                            <h3>Categories</h3>
+                            <div class="tech-stack-list">
+                                <span>Hardware</span>
+                                <span>Embedded Systems</span>
+                                <span>Aerospace</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Projects -->
+        <section class="related-projects">
+            <div class="container">
+                <h2>Related Projects</h2>
+                <div class="related-grid">
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <span>01</span>
+                            </div>
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Simulation</span>
+                            <h3 class="project-title">URSA Rocket Simulation</h3>
+                            <p class="project-description">
+                                Virtual 3D rocket simulation with physics calculations.
+                            </p>
+                            <div class="project-links">
+                                <a href="ursa.html" class="project-link">View Project</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <span>02</span>
+                            </div>
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">AI/ML</span>
+                            <h3 class="project-title">Deepfake Detection</h3>
+                            <p class="project-description">
+                                Advanced deep learning for detecting AI-generated media.
+                            </p>
+                            <div class="project-links">
+                                <a href="deepfake-detection.html" class="project-link">View Project</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <span>03</span>
+                            </div>
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">AI/ML</span>
+                            <h3 class="project-title">Mis-Information Detector</h3>
+                            <p class="project-description">
+                                Real-time misinformation detection using NLP.
+                            </p>
+                            <div class="project-links">
+                                <a href="misinformation-detector.html" class="project-link">View Project</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="../index.html" class="footer-logo">
+                        <span class="logo-text">Portfolio</span>
+                        <span class="logo-dot"></span>
+                    </a>
+                    <p class="footer-tagline">Creating digital experiences that inspire.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navigation</h4>
+                        <a href="../index.html">Home</a>
+                        <a href="../projects.html">Projects</a>
+                        <a href="../about.html">About</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <a href="https://github.com/oslowtech" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://www.linkedin.com/in/pranjal-giri-057758260/" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="mailto:pranjalgiri1122005@gmail.com">Email</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+    <script src="../js/projects.js"></script>
+</body>
+</html>

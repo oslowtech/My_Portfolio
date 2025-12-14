@@ -38,14 +38,17 @@ async function init() {
         document.body.classList.add('touch');
     }
     
-    // Add loading class to body
-    document.body.classList.add('loading');
-    
-    // Initialize loader animation
-    initLoader();
-    
-    // Simulate loading progress
-    await simulateLoading();
+    // Only add loading class and show loader if loader element exists
+    if (elements.loader) {
+        // Add loading class to body
+        document.body.classList.add('loading');
+        
+        // Initialize loader animation
+        initLoader();
+        
+        // Simulate loading progress
+        await simulateLoading();
+    }
     
     // Initialize main scene after loading
     initHeroScene();
@@ -59,7 +62,7 @@ async function init() {
     initContactForm();
     initActiveNav();
     
-    // Remove loading state
+    // Ensure loading state is removed
     document.body.classList.remove('loading');
 }
 
