@@ -2,6 +2,13 @@
    PROJECTS PAGE STYLES
    ============================================ */
 
+/* Ensure proper scrolling */
+.projects-page {
+    min-height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
 /* Projects Hero */
 .projects-hero {
     position: relative;

@@ -2,6 +2,13 @@
    ABOUT PAGE STYLES
    ============================================ */
 
+/* Ensure proper scrolling */
+.about-page {
+    min-height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
 /* About Hero */
 .about-hero {
     position: relative;

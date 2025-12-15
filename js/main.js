@@ -299,6 +299,12 @@ function initActiveNav() {
 function initContactForm() {
     if (!elements.contactForm) return;
     
+    // API Base URL - automatically detects environment
+    const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+    const API_BASE = isLocal 
+        ? 'http://localhost:3000/api'
+        : 'https://YOUR-BACKEND-URL.railway.app/api'; // TODO: Replace with your Railway/Render URL
+    
     elements.contactForm.addEventListener('submit', async (e) => {
         e.preventDefault();
         
@@ -306,24 +312,59 @@ function initContactForm() {
         const submitBtn = elements.contactForm.querySelector('.form-submit');
         const originalText = submitBtn.innerHTML;
         
+        // Get form data
+        const data = {
+            name: formData.get('name'),
+            email: formData.get('email'),
+            subject: formData.get('subject'),
+            message: formData.get('message')
+        };
+        
         // Update button state
         submitBtn.innerHTML = '<span>Sending...</span>';
         submitBtn.disabled = true;
         
-        // Simulate form submission
-        await new Promise(resolve => setTimeout(resolve, 2000));
-        
-        // Success state
-        submitBtn.innerHTML = '<span>Message Sent! ✓</span>';
-        submitBtn.style.background = 'linear-gradient(135deg, #06d6a0 0%, #4f9cf9 100%)';
-        
-        // Reset form
-        setTimeout(() => {
-            elements.contactForm.reset();
-            submitBtn.innerHTML = originalText;
-            submitBtn.disabled = false;
-            submitBtn.style.background = '';
-        }, 3000);
+        try {
+            // Send to backend API
+            const response = await fetch(`${API_BASE}/contact`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(data)
+            });
+            
+            const result = await response.json();
+            
+            if (response.ok) {
+                // Success state
+                submitBtn.innerHTML = '<span>Message Sent! ✓</span>';
+                submitBtn.style.background = 'linear-gradient(135deg, #06d6a0 0%, #4f9cf9 100%)';
+                
+                // Reset form
+                setTimeout(() => {
+                    elements.contactForm.reset();
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                    submitBtn.style.background = '';
+                }, 3000);
+            } else {
+                throw new Error(result.error || 'Failed to send message');
+            }
+        } catch (error) {
+            console.error('Form submission error:', error);
+            
+            // Error state
+            submitBtn.innerHTML = '<span>Failed to Send ✗</span>';
+            submitBtn.style.background = 'linear-gradient(135deg, #ef4444 0%, #dc2626 100%)';
+            
+            // Reset button
+            setTimeout(() => {
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                submitBtn.style.background = '';
+            }, 3000);
+        }
     });
 }
 
