@@ -303,7 +303,7 @@ function initContactForm() {
     const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
     const API_BASE = isLocal 
         ? 'http://localhost:3000/api'
-        : 'https://YOUR-BACKEND-URL.railway.app/api'; // TODO: Replace with your Railway/Render URL
+        : 'https://myportfolio-production-672f.up.railway.app/api';
     
     elements.contactForm.addEventListener('submit', async (e) => {
         e.preventDefault();
