@@ -365,8 +365,12 @@ app.patch('/api/admin/password', authenticateToken, async (req, res) => {
 
 app.post('/api/setup', async (req, res) => {
     try {
+        console.log('Setup endpoint called with:', { username: req.body.username, email: req.body.email });
+        
         // Check if admin already exists
         const existingAdmin = await Admin.findOne();
+        console.log('Existing admin check:', existingAdmin ? 'Admin exists' : 'No admin found');
+        
         if (existingAdmin) {
             return res.status(400).json({ error: 'Admin already exists. Use login instead.' });
         }
@@ -381,21 +385,27 @@ app.post('/api/setup', async (req, res) => {
             return res.status(400).json({ error: 'Password must be at least 8 characters.' });
         }
 
+        console.log('Hashing password...');
         const salt = await bcrypt.genSalt(10);
         const hashedPassword = await bcrypt.hash(password, salt);
 
+        console.log('Creating admin document...');
         const admin = new Admin({
             username,
             password: hashedPassword,
             email
         });
 
+        console.log('Saving admin to database...');
         await admin.save();
+        console.log('Admin created successfully!');
 
         res.status(201).json({ message: 'Admin account created successfully. You can now login.' });
     } catch (err) {
         console.error('Setup error:', err);
-        res.status(500).json({ error: 'Failed to create admin account.' });
+        console.error('Error stack:', err.stack);
+        console.error('Error message:', err.message);
+        res.status(500).json({ error: 'Failed to create admin account.', details: err.message });
     }
 });
 
